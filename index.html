@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="ko" class="scroll-smooth">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>포트폴리오 — 소프트웨어 개발 · 정보보안 · 시스템</title>
+  <meta name="description" content="문제 해결 과정과 기술적 깊이를 담은 소프트웨어 개발 및 정보보안/시스템 포트폴리오">
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script src="./js/tailwind-config.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Noto+Sans+KR:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap"
+    rel="stylesheet">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=block"
+    rel="stylesheet">
+  <link rel="stylesheet" href="./css/styles.css">
+</head>
+
+<body class="bg-light-surface text-light-on-surface antialiased">
+  <a href="#main-content" class="skip-link">본문 바로가기</a>
+
+  <div class="min-h-screen flex flex-col">
+    <!-- Top Navigation -->
+    <header class="sticky top-0 z-30 bg-light-surface/95 backdrop-blur border-b border-light-outline-variant">
+      <div class="max-w-6xl mx-auto px-4 md:px-6 h-16 flex items-center justify-between gap-4">
+        <a href="#top" class="flex items-center gap-2.5 min-w-0">
+          <span class="w-2.5 h-2.5 rounded-full bg-light-primary shrink-0" aria-hidden="true"></span>
+          <span id="navName" class="font-title text-title-md text-light-on-surface truncate">이름을 입력하세요</span>
+          <span id="navRole" class="hidden sm:inline font-mono text-mono-sm text-light-on-surface-variant truncate">Security &amp; Systems Dev</span>
+        </a>
+
+        <nav aria-label="주요 섹션" class="hidden md:flex items-center gap-5 lg:gap-6">
+          <a href="#about"
+            class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change ease-state-change">핵심 역량</a>
+          <a href="#projects"
+            class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change ease-state-change">프로젝트</a>
+          <a href="#skills"
+            class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change ease-state-change">기술 스택</a>
+          <a href="#troubleshooting"
+            class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change ease-state-change">트러블슈팅</a>
+          <a href="#education"
+            class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change ease-state-change">학력 · 활동</a>
+        </nav>
+
+        <div class="flex items-center gap-2 sm:gap-3 shrink-0">
+          <button type="button" id="openEditorBtn"
+            class="inline-flex items-center justify-center gap-1.5 px-3 py-2 rounded bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant hover:bg-light-surface-container-low focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary transition-colors duration-state-change ease-state-change"
+            aria-label="포트폴리오 내용 편집 열기">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">edit_square</span>
+            <span class="hidden sm:inline font-label text-label-lg">편집</span>
+          </button>
+
+          <a href="#contact"
+            class="inline-flex items-center justify-center gap-2 px-3.5 sm:px-4 py-2 rounded bg-light-primary text-light-on-primary hover:bg-light-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">mail</span>
+            <span class="font-label text-label-lg">연락하기</span>
+          </a>
+
+          <button type="button" id="mobileMenuBtn"
+            class="md:hidden inline-flex items-center justify-center w-10 h-10 rounded bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant hover:bg-light-surface-container-low focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary"
+            aria-expanded="false" aria-controls="mobileNav" aria-label="모바일 메뉴 열기">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">menu</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Navigation -->
+      <nav id="mobileNav" aria-label="모바일 섹션 메뉴"
+        class="hidden md:hidden border-t border-light-outline-variant bg-light-surface-container-low px-4 py-3">
+        <div class="flex flex-col gap-2">
+          <a href="#about" class="mobile-nav-link py-2 px-2 rounded font-label text-label-lg text-light-on-surface hover:bg-light-surface-container">핵심 역량</a>
+          <a href="#projects" class="mobile-nav-link py-2 px-2 rounded font-label text-label-lg text-light-on-surface hover:bg-light-surface-container">프로젝트</a>
+          <a href="#skills" class="mobile-nav-link py-2 px-2 rounded font-label text-label-lg text-light-on-surface hover:bg-light-surface-container">기술 스택</a>
+          <a href="#troubleshooting" class="mobile-nav-link py-2 px-2 rounded font-label text-label-lg text-light-on-surface hover:bg-light-surface-container">트러블슈팅</a>
+          <a href="#education" class="mobile-nav-link py-2 px-2 rounded font-label text-label-lg text-light-on-surface hover:bg-light-surface-container">학력 · 활동</a>
+        </div>
+      </nav>
+    </header>
+
+    <!-- Local Draft / Template Banner -->
+    <div id="statusBanner" class="hidden bg-light-secondary-container/70 border-b border-light-outline-variant">
+      <div class="max-w-6xl mx-auto px-4 md:px-6 py-2.5 flex flex-wrap items-center justify-between gap-2">
+        <p id="statusBannerText" class="font-body text-body-md text-light-on-secondary-container"></p>
+        <div class="flex items-center gap-2">
+          <button type="button" id="bannerEditBtn"
+            class="px-3 py-1 rounded bg-light-surface-container-lowest border border-light-outline-variant font-label text-label-sm text-light-on-surface hover:bg-light-surface-container-low">
+            직접 입력 · 수정하기
+          </button>
+          <button type="button" id="bannerExportBtn"
+            class="hidden px-3 py-1 rounded bg-light-secondary text-light-on-secondary font-label text-label-sm hover:opacity-90">
+            portfolio.json 저장
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <main id="main-content" class="flex-1">
+      <div id="top"></div>
+
+      <!-- 1. Hero Section -->
+      <section aria-labelledby="heroHeadline"
+        class="max-w-6xl mx-auto px-4 md:px-6 py-12 md:py-16 border-b border-light-outline-variant">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
+          <!-- Left: Bio & Primary Actions -->
+          <div class="lg:col-span-7 flex flex-col items-start gap-6 min-w-0">
+            <span
+              class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-light-secondary-container text-light-on-secondary-container max-w-full">
+              <span class="material-symbols-outlined text-label-lg shrink-0" aria-hidden="true">verified</span>
+              <span id="heroBadge" class="font-label text-label-sm truncate">소프트웨어 개발 · 정보보안/시스템 포지션</span>
+            </span>
+
+            <div class="flex flex-col gap-4 w-full">
+              <h1 id="heroHeadline"
+                class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface text-balance whitespace-pre-line break-words">
+              </h1>
+              <p id="heroSummary"
+                class="font-body text-body-lg text-light-on-surface-variant max-w-prose text-pretty break-words">
+              </p>
+            </div>
+
+            <div class="flex flex-wrap items-center gap-3">
+              <a href="#projects"
+                class="inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded bg-light-primary text-light-on-primary hover:bg-light-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary transition-colors duration-state-change ease-state-change">
+                <span class="font-label text-label-lg">프로젝트 보기</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_downward</span>
+              </a>
+
+              <a id="heroGithubLink" href="https://github.com" target="_blank" rel="noopener noreferrer"
+                class="inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant hover:bg-light-surface-container-low focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary transition-colors duration-state-change ease-state-change">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">code</span>
+                <span class="font-label text-label-lg">GitHub</span>
+              </a>
+
+              <a id="heroResumeLink" href="#contact"
+                class="hidden items-center justify-center gap-2 px-5 py-2.5 rounded bg-light-surface-container-low text-light-on-surface border border-light-outline-variant hover:bg-light-surface-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary transition-colors duration-state-change ease-state-change">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">attach_file</span>
+                <span id="heroResumeLabel" class="font-label text-label-lg">첨부 파일</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Right: Profile & Focus Card -->
+          <div class="lg:col-span-5 min-w-0">
+            <aside aria-label="프로필 요약"
+              class="bg-light-surface-container-lowest rounded-md border border-light-outline-variant p-6 flex flex-col gap-6 shadow-sm">
+              <div class="flex items-center gap-4 min-w-0">
+                <img id="profileAvatar" src="./assets/avatar-placeholder.svg" alt="개발자 프로필 일러스트"
+                  class="w-16 h-16 rounded-full object-cover border border-light-outline-variant shrink-0 bg-light-surface-container-low">
+                <div class="flex flex-col gap-1 min-w-0">
+                  <h2 id="profileFullName" class="font-title text-title-lg text-light-on-surface break-words"></h2>
+                  <p id="profileMeta" class="font-body text-body-md text-light-on-surface-variant break-words"></p>
+                </div>
+              </div>
+
+              <div id="profileHighlights" class="grid grid-cols-3 gap-3 pt-4 border-t border-light-outline-variant">
+              </div>
+
+              <div class="flex flex-col gap-2 pt-2 border-t border-light-outline-variant">
+                <div class="flex items-center justify-between gap-2 min-w-0">
+                  <span class="font-label text-label-sm text-light-on-surface-variant shrink-0">주력 분야</span>
+                  <span id="profilePrimaryStack"
+                    class="font-mono text-mono-sm text-light-on-surface text-right truncate"></span>
+                </div>
+                <div class="flex items-center justify-between gap-2 min-w-0">
+                  <span class="font-label text-label-sm text-light-on-surface-variant shrink-0">이메일</span>
+                  <a id="profileEmailLink" href="mailto:your.email@example.com"
+                    class="font-mono text-mono-sm text-light-primary hover:underline text-right truncate"></a>
+                </div>
+              </div>
+            </aside>
+          </div>
+        </div>
+      </section>
+
+      <!-- 2. About & Core Strengths Section -->
+      <section id="about" aria-labelledby="aboutHeading"
+        class="max-w-6xl mx-auto px-4 md:px-6 py-12 md:py-16 border-b border-light-outline-variant">
+        <div class="flex flex-col gap-2 mb-8">
+          <h2 id="aboutHeading" class="font-headline text-headline-md text-light-on-surface">핵심 역량</h2>
+          <p id="aboutSubtitle" class="font-body text-body-md text-light-on-surface-variant max-w-prose"></p>
+        </div>
+
+        <div id="strengthsGrid" class="grid grid-cols-1 md:grid-cols-3 gap-6 items-stretch"></div>
+      </section>
+
+      <!-- 3. Featured Projects Section -->
+      <section id="projects" aria-labelledby="projectsHeading"
+        class="max-w-6xl mx-auto px-4 md:px-6 py-12 md:py-16 border-b border-light-outline-variant">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-8">
+          <div class="flex flex-col gap-2">
+            <h2 id="projectsHeading" class="font-headline text-headline-md text-light-on-surface">대표 프로젝트</h2>
+            <p class="font-body text-body-md text-light-on-surface-variant">
+              문제 상황, 해결 접근 및 구현, 결과와 배운 점을 중심으로 정리했습니다.
+            </p>
+          </div>
+
+          <div id="projectFilters" class="flex flex-wrap items-center gap-2" role="group" aria-label="프로젝트 분야 필터">
+          </div>
+        </div>
+
+        <div id="projectsGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 items-stretch"></div>
+      </section>
+
+      <!-- 4. Skills & Tools Section -->
+      <section id="skills" aria-labelledby="skillsHeading"
+        class="max-w-6xl mx-auto px-4 md:px-6 py-12 md:py-16 border-b border-light-outline-variant">
+        <div class="flex flex-col gap-2 mb-8">
+          <h2 id="skillsHeading" class="font-headline text-headline-md text-light-on-surface">기술 스택 · 도구</h2>
+          <p class="font-body text-body-md text-light-on-surface-variant">
+            실제 문제 해결과 검증 과정에서 직접 활용한 기술 중심으로 정리했습니다.
+          </p>
+        </div>
+
+        <div id="skillsGrid" class="grid grid-cols-1 md:grid-cols-3 gap-6 items-stretch"></div>
+      </section>
+
+      <!-- Troubleshooting & Education Split -->
+      <section id="troubleshooting" aria-labelledby="troubleshootingHeading"
+        class="max-w-6xl mx-auto px-4 md:px-6 py-12 md:py-16 border-b border-light-outline-variant">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12">
+          <!-- Troubleshooting Notes -->
+          <div class="lg:col-span-7 flex flex-col gap-6 min-w-0">
+            <div class="flex flex-col gap-2">
+              <h2 id="troubleshootingHeading" class="font-headline text-headline-md text-light-on-surface">문제 해결 기록</h2>
+              <p class="font-body text-body-md text-light-on-surface-variant">
+                마주한 이슈를 가설-검증 과정과 재현 가능한 결과 중심으로 기록합니다.
+              </p>
+            </div>
+            <div id="troubleshootingList" class="flex flex-col gap-4"></div>
+          </div>
+
+          <!-- Education & Certifications -->
+          <div id="education" class="lg:col-span-5 flex flex-col gap-6 min-w-0">
+            <div class="flex flex-col gap-2">
+              <h2 class="font-headline text-headline-md text-light-on-surface">학력 · 교육 · 자격</h2>
+              <p class="font-body text-body-md text-light-on-surface-variant">
+                사실에 기반한 전공 이수, 교육, 자격 사항을 간결하게 정리합니다.
+              </p>
+            </div>
+
+            <div
+              class="bg-light-surface-container-low rounded-md border border-light-outline-variant p-6 flex flex-col gap-5">
+              <div id="educationList" class="flex flex-col gap-4"></div>
+
+              <div class="border-t border-light-outline-variant pt-4 flex flex-col gap-2">
+                <h3 class="font-title text-title-md text-light-on-surface">자격 · 관심 키워드</h3>
+                <div id="certificationsList" class="flex flex-wrap gap-2"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- 5. Contact Footer -->
+    <footer id="contact" class="bg-light-surface-container-low">
+      <div
+        class="max-w-6xl mx-auto px-4 md:px-6 py-10 flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
+        <div class="flex flex-col gap-1 min-w-0">
+          <h2 id="contactHeadline" class="font-title text-title-lg text-light-on-surface"></h2>
+          <p id="contactDescription" class="font-body text-body-md text-light-on-surface-variant max-w-prose"></p>
+        </div>
+
+        <div id="contactActions" class="flex flex-wrap items-center gap-3">
+          <button type="button" id="copyEmailBtn"
+            class="inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded bg-light-primary text-light-on-primary hover:bg-light-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">content_copy</span>
+            <span id="copyEmailLabel" class="font-label text-label-lg"></span>
+          </button>
+          <div id="footerLinks" class="flex flex-wrap items-center gap-2.5"></div>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <!-- Project Case Study Modal -->
+  <div id="projectModal"
+    class="hidden fixed inset-0 z-50 bg-light-inverse-surface/60 items-center justify-center p-4" role="dialog"
+    aria-modal="true" aria-labelledby="modalTitle">
+    <div id="projectModalPanel"
+      class="bg-light-surface-container-lowest rounded-md border border-light-outline-variant max-w-2xl w-full max-h-[90vh] overflow-y-auto custom-scroll p-6 md:p-8 flex flex-col gap-5 shadow-lg">
+      <div class="flex items-start justify-between gap-4">
+        <div class="flex flex-col gap-1 min-w-0">
+          <span id="modalPeriod" class="font-label text-label-sm text-light-primary"></span>
+          <h3 id="modalTitle" class="font-headline text-headline-md text-light-on-surface break-words"></h3>
+        </div>
+        <button type="button" id="closeModalIconBtn" aria-label="상세 창 닫기"
+          class="inline-flex items-center justify-center w-10 h-10 shrink-0 rounded bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant hover:bg-light-surface-container-low focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary transition-colors duration-state-change ease-state-change">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">close</span>
+        </button>
+      </div>
+
+      <div id="modalTags" class="flex flex-wrap gap-1.5"></div>
+
+      <div class="flex flex-col gap-4 border-t border-light-outline-variant pt-4">
+        <div>
+          <h4 class="font-title text-title-md text-light-on-surface mb-1">문제 상황</h4>
+          <p id="modalProblem" class="font-body text-body-md text-light-on-surface-variant text-pretty break-words"></p>
+        </div>
+        <div>
+          <h4 class="font-title text-title-md text-light-on-surface mb-1">접근 및 구현</h4>
+          <p id="modalApproach" class="font-body text-body-md text-light-on-surface-variant text-pretty break-words"></p>
+        </div>
+        <div class="bg-light-surface-container-low rounded p-4">
+          <h4 class="font-title text-title-md text-light-secondary mb-1">결과 및 배운 점</h4>
+          <p id="modalResult" class="font-body text-body-md text-light-on-surface text-pretty break-words"></p>
+        </div>
+      </div>
+
+      <div id="modalLinks" class="flex flex-wrap items-center gap-2.5 pt-2 border-t border-light-outline-variant"></div>
+
+      <div class="flex justify-end gap-3 pt-1">
+        <button type="button" id="closeModalBtn"
+          class="inline-flex items-center justify-center px-5 py-2.5 rounded bg-light-primary text-light-on-primary hover:bg-light-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary transition-colors duration-state-change ease-state-change">
+          <span class="font-label text-label-lg">닫기</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Interactive Portfolio Editor Drawer -->
+  <div id="editorDrawer"
+    class="hidden fixed inset-0 z-50 bg-light-inverse-surface/60 justify-end" role="dialog"
+    aria-modal="true" aria-labelledby="editorTitle">
+    <div id="editorPanel"
+      class="bg-light-surface w-full max-w-2xl h-full flex flex-col border-l border-light-outline-variant shadow-xl">
+      <!-- Editor Header -->
+      <div class="px-5 py-4 bg-light-surface-container-lowest border-b border-light-outline-variant flex items-center justify-between gap-3">
+        <div>
+          <h2 id="editorTitle" class="font-title text-title-lg text-light-on-surface">포트폴리오 직접 편집</h2>
+          <p class="font-body text-body-md text-light-on-surface-variant">수정 후 저장하면 즉시 반영되며, JSON 내보내기로 GitHub에 적용할 수 있습니다.</p>
+        </div>
+        <button type="button" id="closeEditorBtn" aria-label="편집 창 닫기"
+          class="inline-flex items-center justify-center w-10 h-10 rounded border border-light-outline-variant bg-light-surface-container-lowest hover:bg-light-surface-container-low">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">close</span>
+        </button>
+      </div>
+
+      <!-- Editor Toolbar -->
+      <div class="px-5 py-3 bg-light-surface-container-low border-b border-light-outline-variant flex flex-wrap items-center gap-2">
+        <button type="button" id="saveDraftBtn"
+          class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded bg-light-primary text-light-on-primary font-label text-label-sm hover:bg-light-primary-container">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">save</span>
+          <span>브라우저 저장 (즉시 반영)</span>
+        </button>
+        <button type="button" id="exportJsonBtn"
+          class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded bg-light-secondary text-light-on-secondary font-label text-label-sm hover:opacity-90">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">download</span>
+          <span>portfolio.json 내보내기</span>
+        </button>
+        <label
+          class="cursor-pointer inline-flex items-center gap-1.5 px-3.5 py-2 rounded bg-light-surface-container-lowest border border-light-outline-variant font-label text-label-sm text-light-on-surface hover:bg-light-surface-container">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">upload_file</span>
+          <span>JSON 불러오기</span>
+          <input type="file" id="importJsonInput" accept="application/json,.json" class="sr-only">
+        </label>
+        <button type="button" id="resetDataBtn"
+          class="inline-flex items-center gap-1.5 px-3 py-2 rounded border border-light-outline-variant bg-light-surface-container-lowest font-label text-label-sm text-light-error hover:bg-light-error-container/40 ml-auto">
+          <span>초기화</span>
+        </button>
+      </div>
+
+      <!-- Editor Tabs -->
+      <div class="px-5 pt-3 bg-light-surface border-b border-light-outline-variant flex gap-2 overflow-x-auto" role="tablist" aria-label="편집 섹션">
+        <button type="button" role="tab" data-editor-tab="profile" aria-selected="true"
+          class="editor-tab px-3 py-2 rounded-t border border-b-0 border-light-outline-variant bg-light-surface-container-lowest font-label text-label-sm text-light-primary">기본 정보 · 링크</button>
+        <button type="button" role="tab" data-editor-tab="projects" aria-selected="false"
+          class="editor-tab px-3 py-2 rounded-t border border-b-0 border-transparent font-label text-label-sm text-light-on-surface-variant hover:text-light-on-surface">프로젝트 · 첨부파일</button>
+        <button type="button" role="tab" data-editor-tab="strengths" aria-selected="false"
+          class="editor-tab px-3 py-2 rounded-t border border-b-0 border-transparent font-label text-label-sm text-light-on-surface-variant hover:text-light-on-surface">핵심 역량 · 스택</button>
+        <button type="button" role="tab" data-editor-tab="notes" aria-selected="false"
+          class="editor-tab px-3 py-2 rounded-t border border-b-0 border-transparent font-label text-label-sm text-light-on-surface-variant hover:text-light-on-surface">트러블슈팅 · 학력</button>
+      </div>
+
+      <!-- Editor Body -->
+      <div id="editorFormBody" class="flex-1 overflow-y-auto custom-scroll p-5 flex flex-col gap-5"></div>
+
+      <!-- Editor Toast -->
+      <div id="editorFeedback" class="hidden px-5 py-2.5 bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm border-t border-light-outline-variant"></div>
+    </div>
+  </div>
+
+  <script src="./js/default-data.js"></script>
+  <script src="./js/app.js"></script>
+  <script src="./js/editor.js"></script>
+</body>
+
+</html>

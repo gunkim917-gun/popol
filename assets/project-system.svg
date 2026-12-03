@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 320" fill="none" role="img" aria-label="정적 웹 아키텍처 및 데이터 흐름 일러스트">
+  <rect width="640" height="320" rx="8" fill="#FFF1ED"/>
+  <rect x="52" y="54" width="240" height="212" rx="10" fill="#FFFFFF" stroke="#E1BFB5" stroke-width="2"/>
+  <text x="72" y="86" fill="#9B2F00" font-family="monospace" font-size="12" font-weight="600">data/portfolio.json</text>
+  <rect x="72" y="104" width="200" height="22" rx="4" fill="#FFF8F6" stroke="#F7DDD6"/>
+  <text x="82" y="119" fill="#59413A" font-family="monospace" font-size="11">"profile": { ... }</text>
+  <rect x="72" y="136" width="200" height="22" rx="4" fill="#FFF8F6" stroke="#F7DDD6"/>
+  <text x="82" y="151" fill="#59413A" font-family="monospace" font-size="11">"projects": [ ... ]</text>
+  <rect x="72" y="168" width="200" height="22" rx="4" fill="#FFF8F6" stroke="#F7DDD6"/>
+  <text x="82" y="183" fill="#59413A" font-family="monospace" font-size="11">"skills": [ ... ]</text>
+  <rect x="72" y="206" width="124" height="34" rx="6" fill="#9B2F00"/>
+  <text x="134" y="227" text-anchor="middle" fill="#FFFFFF" font-family="monospace" font-size="11" font-weight="600">EXPORT JSON</text>
+
+  <path d="M292 160H348" stroke="#006A63" stroke-width="2.5"/>
+  <polygon points="348,154 360,160 348,166" fill="#006A63"/>
+
+  <rect x="360" y="54" width="228" height="212" rx="10" fill="#FFFFFF" stroke="#006A63" stroke-width="2"/>
+  <rect x="360" y="54" width="228" height="36" rx="10" fill="#99EFE5"/>
+  <text x="474" y="77" text-anchor="middle" fill="#006F67" font-family="monospace" font-size="12" font-weight="600">GITHUB PAGES</text>
+  <rect x="380" y="110" width="188" height="44" rx="6" fill="#FFF1ED" stroke="#E1BFB5"/>
+  <text x="394" y="130" fill="#261814" font-family="monospace" font-size="11" font-weight="600">Semantic HTML</text>
+  <text x="394" y="145" fill="#59413A" font-family="monospace" font-size="10">Safe DOM Binding</text>
+  <rect x="380" y="168" width="188" height="44" rx="6" fill="#FFF1ED" stroke="#E1BFB5"/>
+  <text x="394" y="188" fill="#261814" font-family="monospace" font-size="11" font-weight="600">Live Browser Editor</text>
+  <text x="394" y="203" fill="#59413A" font-family="monospace" font-size="10">File Attach + Links</text>
+  <rect x="380" y="226" width="188" height="24" rx="4" fill="#006A63"/>
+  <text x="474" y="242" text-anchor="middle" fill="#FFFFFF" font-family="monospace" font-size="10" font-weight="600">CI/CD AUTO DEPLOY</text>
+</svg>

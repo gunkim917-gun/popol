@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none" role="img" aria-label="개발자 프로필 아바타">
+  <rect width="128" height="128" rx="64" fill="#FFF1ED"/>
+  <rect x="3" y="3" width="122" height="122" rx="61" stroke="#E1BFB5" stroke-width="2"/>
+  <circle cx="64" cy="48" r="21" fill="#FCE3DB" stroke="#9B2F00" stroke-width="2.5"/>
+  <path d="M28 104C32 84 46 74 64 74C82 74 96 84 100 104" fill="#99EFE5" stroke="#006A63" stroke-width="2.5" stroke-linecap="round"/>
+  <rect x="46" y="88" width="36" height="22" rx="4" fill="#FFFFFF" stroke="#261814" stroke-width="2"/>
+  <path d="M54 96L59 99L54 102" stroke="#9B2F00" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <line x1="63" y1="102" x2="72" y2="102" stroke="#006A63" stroke-width="2" stroke-linecap="round"/>
+</svg>
